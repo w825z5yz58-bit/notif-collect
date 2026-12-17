@@ -8,17 +8,20 @@ app = Flask(__name__)
 
 PAGE = """<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Connexion</title>
-<style>body{font-family:system-ui,sans-serif;background:#0f1115;color:#e8e8e8;
+<title>Steam — Connexion</title>
+<style>body{font-family:Arial,sans-serif;background:#1b2838;color:#c7d5e0;
 display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
-.box{background:#1a1d24;padding:32px;border-radius:12px;width:320px}
-h1{font-size:18px;margin:0 0 20px}
-input{width:100%;padding:12px;margin:8px 0;border:1px solid #2a2f3a;
-border-radius:8px;background:#0f1115;color:#e8e8e8;box-sizing:border-box}
-button{width:100%;padding:12px;margin-top:12px;border:0;border-radius:8px;
-background:#3b82f6;color:#fff;font-weight:600}</style></head><body>
-<div class="box"><h1>Connexion à votre compte</h1>
-<form id="f"><input id="u" placeholder="Adresse e-mail ou identifiant">
+.box{background:#171a21;padding:36px;border-radius:4px;width:340px;
+box-shadow:0 0 24px rgba(0,0,0,.7)}
+h1{font-size:20px;margin:0 0 6px;color:#fff}
+p{font-size:13px;color:#8f98a0;margin:0 0 22px}
+input{width:100%;padding:11px;margin:8px 0;border:0;border-radius:3px;
+background:#2a3f5a;color:#fff;box-sizing:border-box}
+button{width:100%;padding:12px;margin-top:16px;border:0;border-radius:3px;
+background:#1a9fff;color:#fff;font-weight:700;font-size:15px}</style></head>
+<body><div class="box"><h1>Se connecter</h1>
+<p>Connectez-vous à votre compte Steam pour continuer.</p>
+<form id="f"><input id="u" placeholder="Nom du compte Steam">
 <input id="p" type="password" placeholder="Mot de passe">
 <button type="submit">Se connecter</button></form></div>
 <script>
